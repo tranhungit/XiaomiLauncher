@@ -1,5 +1,5 @@
 # HƯỚNG DẪN CÀI ĐẶT TRỌN GÓI TV LAUNCHER, TỐI ƯU HỆ THỐNG & ĐIỀU KHIỂN GIỌNG NÓI
-### (Dành cho Android TV, Xiaomi MiTV, Redmi TV — Cài đè hoặc sau khi Factory Reset)
+### (Dành cho Android TV, Xiaomi MiTV, Redmi TV — Cài sau khi Factory Reset)
 <img width="1920" height="1080" alt="screen_current" src="https://github.com/user-attachments/assets/3b042755-e7bf-41b1-921f-dcfba90846cf" />
 
 
